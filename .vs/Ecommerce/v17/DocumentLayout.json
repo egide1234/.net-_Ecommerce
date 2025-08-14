@@ -1,0 +1,130 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\my_projects\\Ecommerce\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|D:\\my_projects\\Ecommerce\\ecommerce\\user\\user.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\user\\user.master.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|D:\\my_projects\\Ecommerce\\ecommerce\\admin\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\admin\\contact.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|D:\\my_projects\\Ecommerce\\ecommerce\\user\\sliderusercontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}",
+      "RelativeMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\user\\sliderusercontrol.ascx||{F390D63C-F7D8-4E74-AA04-57C1ECF53D4D}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|D:\\my_projects\\Ecommerce\\ecommerce\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|D:\\my_projects\\Ecommerce\\ecommerce\\user\\user.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}",
+      "RelativeMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\user\\user.master||{B30AFBFF-D992-43B7-B62D-2642580A2883}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|D:\\my_projects\\Ecommerce\\ecommerce\\user\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}",
+      "RelativeMoniker": "D:0:0:{24276106-7B44-428D-B8B7-CF35E3C082A6}|Ecommerce\\Ecommerce.csproj|solutionrelative:ecommerce\\user\\default.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "User.Master.cs",
+              "DocumentMoniker": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\User.Master.cs",
+              "RelativeDocumentMoniker": "Ecommerce\\User\\User.Master.cs",
+              "ToolTip": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\User.Master.cs",
+              "RelativeToolTip": "Ecommerce\\User\\User.Master.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-30T09:54:34.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SliderUserControl.ascx",
+              "DocumentMoniker": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\SliderUserControl.ascx",
+              "RelativeDocumentMoniker": "Ecommerce\\User\\SliderUserControl.ascx",
+              "ToolTip": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\SliderUserControl.ascx",
+              "RelativeToolTip": "Ecommerce\\User\\SliderUserControl.ascx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003302|",
+              "WhenOpened": "2024-12-30T09:54:16.369Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "User.Master",
+              "DocumentMoniker": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\User.Master",
+              "RelativeDocumentMoniker": "Ecommerce\\User\\User.Master",
+              "ToolTip": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\User.Master",
+              "RelativeToolTip": "Ecommerce\\User\\User.Master",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-27T09:49:17.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Contact.aspx",
+              "DocumentMoniker": "D:\\my_projects\\Ecommerce\\Ecommerce\\Admin\\Contact.aspx",
+              "RelativeDocumentMoniker": "Ecommerce\\Admin\\Contact.aspx",
+              "ToolTip": "D:\\my_projects\\Ecommerce\\Ecommerce\\Admin\\Contact.aspx",
+              "RelativeToolTip": "Ecommerce\\Admin\\Contact.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-28T06:24:55.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Web.config",
+              "DocumentMoniker": "D:\\my_projects\\Ecommerce\\Ecommerce\\Web.config",
+              "RelativeDocumentMoniker": "Ecommerce\\Web.config",
+              "ToolTip": "D:\\my_projects\\Ecommerce\\Ecommerce\\Web.config",
+              "RelativeToolTip": "Ecommerce\\Web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2024-12-27T11:10:16.175Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Default.aspx",
+              "DocumentMoniker": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\Default.aspx",
+              "RelativeDocumentMoniker": "Ecommerce\\User\\Default.aspx",
+              "ToolTip": "D:\\my_projects\\Ecommerce\\Ecommerce\\User\\Default.aspx",
+              "RelativeToolTip": "Ecommerce\\User\\Default.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2024-12-30T08:20:18.611Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
